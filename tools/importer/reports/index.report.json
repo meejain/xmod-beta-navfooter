@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://www.hyundai.com.br/",
+  "path": "index",
+  "timestamp": "2026-05-14T20:11:26.011Z",
+  "title": "Hyundai Motor Brasil",
+  "template": "homepage",
+  "blocks": [
+    "carousel-promo",
+    "hero-vehicle",
+    "cards-vehicle",
+    "cards-mosaic",
+    "carousel-offers",
+    "columns-cta",
+    "columns-hub",
+    "columns-banner"
+  ]
+}

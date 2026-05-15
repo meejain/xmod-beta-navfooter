@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-vehicle",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-05-14T19:50:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.hyundai.com.br/",
+    "originPage": "Hyundai Brazil homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "vehicle-feature",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "background image/video + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "vehicle feature hero sections",
+      "automotive product pages",
+      "dark-themed hero banners with single CTA"
+    ],
+    "notSuitableFor": [
+      "text-heavy hero sections",
+      "light-themed hero banners",
+      "hero sections with multiple CTAs"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-14T19:50:00.000Z"
+  }
+}

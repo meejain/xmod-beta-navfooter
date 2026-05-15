@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-mosaic",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-05-14T19:50:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.hyundai.com.br/",
+    "originPage": "Hyundai Brazil homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "tight",
+    "purpose": "promo-mosaic",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "linked promotional images in mosaic grid",
+    "buttonCount": 0,
+    "imageCount": 5
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "promotional image mosaics",
+      "homepage feature tiles",
+      "linked image grid layouts"
+    ],
+    "notSuitableFor": [
+      "text-heavy card grids",
+      "product detail cards",
+      "uniform-size card layouts"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-14T19:50:00.000Z"
+  }
+}
