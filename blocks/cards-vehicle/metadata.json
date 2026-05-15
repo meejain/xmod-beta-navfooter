@@ -1,0 +1,39 @@
+{
+  "variantName": "cards-vehicle",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-05-14T19:50:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.hyundai.com.br/",
+    "originPage": "Hyundai Brazil homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "vehicle-showroom",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "vehicle image + name + price + CTA",
+    "buttonCount": 1,
+    "imageCount": 7
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "vehicle lineup grid displays",
+      "automotive product cards",
+      "model comparison pages"
+    ],
+    "notSuitableFor": [
+      "text-only feature cards",
+      "blog post article cards",
+      "small icon-based feature lists"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-05-14T19:50:00.000Z"
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "metadata": {
+    "projectType": "doc"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.hyundai.com.br/"
+      ],
+      "description": "Hyundai Brazil homepage with hero carousel, vehicle lineup, promotions, and brand content",
+      "blocks": [
+        {
+          "name": "carousel-promo",
+          "instances": [
+            ".hyundai-carousel-container"
+          ]
+        },
+        {
+          "name": "hero-vehicle",
+          "instances": [
+            ".full-video-page"
+          ]
+        },
+        {
+          "name": "cards-vehicle",
+          "instances": [
+            ".vehicle-showroom"
+          ]
+        },
+        {
+          "name": "cards-mosaic",
+          "instances": [
+            "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_1161884039_mosaic"
+          ]
+        },
+        {
+          "name": "carousel-offers",
+          "instances": [
+            ".offers-slider"
+          ]
+        },
+        {
+          "name": "columns-cta",
+          "instances": [
+            ".call-page"
+          ]
+        },
+        {
+          "name": "columns-hub",
+          "instances": [
+            ".link-hub"
+          ]
+        },
+        {
+          "name": "columns-banner",
+          "instances": [
+            ".mosaic-wrapper.mosaic-dualcolumn"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero Carousel",
+          "selector": ".hyundai-carousel-container",
+          "style": null,
+          "blocks": [
+            "carousel-promo"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Kona Video Feature",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors",
+          "style": null,
+          "blocks": [
+            "hero-vehicle"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Vehicle Showroom",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_1111485370",
+          "style": null,
+          "blocks": [
+            "cards-vehicle"
+          ],
+          "defaultContent": [
+            "h1.vs-title"
+          ]
+        },
+        {
+          "id": "section-4",
+          "name": "Promotional Mosaic Grid Top",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_1161884039",
+          "style": null,
+          "blocks": [
+            "cards-mosaic"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Offers Slider",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_854163895",
+          "style": null,
+          "blocks": [
+            "carousel-offers"
+          ],
+          "defaultContent": [
+            ".os-texts-home-title",
+            ".os-texts-home-text",
+            ".os-texts-home-col-end .hyundai-button"
+          ]
+        },
+        {
+          "id": "section-6",
+          "name": "Offers Call-to-Action",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_904966112",
+          "style": null,
+          "blocks": [
+            "columns-cta"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-7",
+          "name": "Owners Services Hub",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_354976112",
+          "style": null,
+          "blocks": [
+            "columns-hub"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-8",
+          "name": "Promotional Mosaic Grid Bottom",
+          "selector": "#_content_hmb_br_jcr_content_root_responsivegrid_container_colors_1796570009",
+          "style": null,
+          "blocks": [
+            "columns-banner"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+.hero-vehicle-container .hero-vehicle-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-vehicle {
+  position: relative;
+  padding: 40px 24px;
+  min-height: 300px;
+}
+
+.hero-vehicle h1,
+.hero-vehicle h2,
+.hero-vehicle h3,
+.hero-vehicle h4,
+.hero-vehicle h5,
+.hero-vehicle h6,
+.hero-vehicle p {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--background-color);
+}
+
+.hero-vehicle.no-image * {
+  color: var(--text-color);
+}
+
+.hero-vehicle picture {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  object-fit: cover;
+  box-sizing: border-box;
+}
+
+.hero-vehicle img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+@media (width >= 900px) {
+  .hero-vehicle {
+    padding: 40px 32px;
+  }
+}
